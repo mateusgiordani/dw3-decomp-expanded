@@ -1,5 +1,12 @@
 # dw3-decomp-expanded
 
+> [!NOTE]
+> This project has ended, and this repository is preserved as a historical archive.
+> Its contribution was byte-for-byte verification of published C reconstructions
+> for Card Cage, the card game in Digimon World 2003 (PAL). See the
+> [Card Cage verification report](reports/milestone-1-v0.2.0.md) for the results.
+> Decompilation work continues elsewhere.
+
 A matching decompilation of *Digimon World 2003* / *Digimon World 3*
 (PAL, `SLES-03936`). **407 card game functions are at C matching.
 A new PAL inventory review brings the catalog to 435 functions, with 28
